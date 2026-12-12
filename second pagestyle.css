@@ -1,0 +1,14 @@
+table{
+    borfer-collapse: collapse;
+    border:1px solid black;
+}
+tr, td{
+    borfer-collapse: collapse;
+    border:1px solid black;
+}
+div{
+    float:left
+}
+body{
+    background-color:lightblue;
+}
